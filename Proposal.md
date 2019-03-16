@@ -1,5 +1,4 @@
 **Background:**
-
 The project I want to do is a APP or message reminder that people can check the amount of the people in the gym. So, people can go to the gym at the right time and prevent to go after finding that there is no place for fitness. In addition, as a manager, he can check the amount of people anytime. This is good for 24hours fitness gym. 
 
 **Tasks:**
